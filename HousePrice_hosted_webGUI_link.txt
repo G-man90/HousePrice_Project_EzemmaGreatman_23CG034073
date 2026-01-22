@@ -1,4 +1,4 @@
-Name: Greatman Ezemman
+Name: Greatman Ezemma
 Matric Number: 23CG034073
 Machine Learning Algorithm Used: Linear Regression
 Model Persistence Method: Joblib
