@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>House Price Prediction System</h2>
+    <form method="post">
+        <label>Overall Quality (1-10):</label><br>
+        <input type="number" name="OverallQual" step="1" required><br><br>
+
+        <label>Above Ground Living Area (sq ft):</label><br>
+        <input type="number" name="GrLivArea" step="1" required><br><br>
+
+        <label>Total Basement Area (sq ft):</label><br>
+        <input type="number" name="TotalBsmtSF" step="1" required><br><br>
+
+        <label>Garage Cars:</label><br>
+        <input type="number" name="GarageCars" step="1" required><br><br>
+
+        <label>Full Bathrooms:</label><br>
+        <input type="number" name="FullBath" step="1" required><br><br>
+
+        <label>Year Built:</label><br>
+        <input type="number" name="YearBuilt" step="1" required><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if price %}
+        <h3>Predicted House Price: ${{ price }}</h3>
+    {% endif %}
+</body>
+</html>
